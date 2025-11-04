@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed>
+  <feed_version>2</feed_version>
+
+  <object>
+    <Category>flatRent</Category>
+    <ExternalId>MANUS_RENT_1</ExternalId>
+    <Title>Дизайнерская 2-к квартира на Петроградке</Title>
+    <Description>Элегантная 2-комнатная квартира: 60 м², 4/10 этаж. Полностью укомплектована мебелью и техникой, светлые комнаты, две рабочие зоны. Долгосрочная аренда ответственным арендаторам.</Description>
+
+    <Address>Санкт-Петербург, Малая Зеленина улица, 1/22</Address>
+    <Coordinates>
+      <Lat>59.96244</Lat>
+      <Lng>30.282657</Lng>
+    </Coordinates>
+
+    <FlatRoomsCount>2</FlatRoomsCount>
+    <TotalArea>60</TotalArea>
+    <FloorNumber>4</FloorNumber>
+
+    <Building>
+      <FloorsCount>10</FloorsCount>
+    </Building>
+
+    <RoomType>separate</RoomType>
+    <BedsCount>2</BedsCount>
+    <IsEuroFlat>false</IsEuroFlat>
+    <RepairType>design</RepairType>
+    <ChildrenAllowed>true</ChildrenAllowed>
+    <PetsAllowed>false</PetsAllowed>
+
+    <Photos>
+      <PhotoSchema>
+        <FullUrl>https://i.imgur.com/pasted_file_4vnOFg_image.png</FullUrl>
+        <IsDefault>true</IsDefault>
+      </PhotoSchema>
+      <PhotoSchema>
+        <FullUrl>https://i.imgur.com/pasted_file_keOprs_image.png</FullUrl>
+      </PhotoSchema>
+    </Photos>
+
+    <Phones>
+      <PhoneSchema>
+        <CountryCode>+7</CountryCode>
+        <Number>9319913655</Number>
+      </PhoneSchema>
+    </Phones>
+
+    <BargainTerms>
+      <Price>60000</Price>
+      <Currency>rur</Currency>
+      <LeaseTermType>longTerm</LeaseTermType>
+      <PrepayMonths>1</PrepayMonths>
+      <Deposit>60000</Deposit>
+    </BargainTerms>
+  </object>
+
+</feed>
